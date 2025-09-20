@@ -1,0 +1,35 @@
+<?php
+
+        $numeros = array();
+        $par = array();
+        $impar = array();
+
+        for($i = 1; $i <= 10; $i++){
+            
+            $numero = readline("Digite o numero $i: ");
+            $numeros[] = $numero; 
+        }
+
+        echo"Dividindo em pares e impares \n";
+
+
+        foreach($numeros as $numero){
+            if ($numero % 2 == 0 ){
+                $par[] = $numero;
+            } else {
+                $impar[] = $numero;
+            }
+        }
+        
+        foreach($par as $par){
+            echo$par ;
+        } "\n";
+        
+        echo"Numeros impares \n";
+        
+        foreach($impar as $impar){
+            echo$impar;
+        }
+
+
+?>
